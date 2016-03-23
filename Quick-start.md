@@ -40,6 +40,7 @@ Completed: 54 msec
     dsql exec --sql="insert into ORDERS(ID,OrdNo) values(2,2001)" -d DBTWO
 ```
 
+### Execute sql select the database 
 ```
     dsql select --sql "select * from ORDERS" --format=table
 ┌────────────────┬────────────┬────────────────────────────┐
