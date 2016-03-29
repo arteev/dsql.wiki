@@ -8,6 +8,7 @@ Ok! Let's go!
     mkdir $HOME/myrepo
     cd  $HOME/myrepo
     dsql -r repository.sqlite db add --code DBONE --uri $HOME/myrepo/db1.sqlite --engine sqlite3
+    dsql -r repository.sqlite db add --code DBTWO --uri $HOME/myrepo/db2.sqlite --engine sqlite3
 ```
 
 Check it
